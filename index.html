@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17110e" />
+  <title>BURGER HOUSE | Bite Into Happiness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">FRESHLY GRILLED. ALWAYS DELICIOUS. <span>•</span> FREE DELIVERY ON ORDERS ABOVE ₹499</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Burger House home"><span class="brand-mark">B</span><span>BURGER<span class="brand-accent">HOUSE</span><small>GOOD FOOD. GOOD MOOD.</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#offers">Offers</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="cartOpen" aria-label="Open cart">🛒<span class="cart-count" id="cartCount">0</span></button>
+      <a class="login-btn" href="#contact">Login / Sign Up</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE ULTIMATE BURGER EXPERIENCE</p>
+        <h1>BITE INTO<br><em>HAPPINESS.</em></h1>
+        <p class="hero-subtitle">Fresh Ingredients. Juicy Burgers.<br>Unforgettable Taste.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#menu">ORDER NOW <span>↗</span></a><a class="btn btn-outline" href="#menu">EXPLORE MENU</a></div>
+        <div class="hero-proof"><div class="proof-avatars"><b>J</b><b>A</b><b>R</b></div><div><strong>4.9/5</strong><small>Loved by 2,000+ burger fans</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=90" alt="Juicy double cheeseburger" />
+        <div class="hero-sticker"><strong>100%</strong><span>FRESH<br>GOODNESS</span></div>
+        <div class="floating-note">MADE WITH<br><b>LOVE & FIRE</b> 🔥</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">OUR SIGNATURE COLLECTION</p><h2>BURGERS THAT<br><em>HIT DIFFERENT.</em></h2></div><p>Big flavour. Fresh ingredients. Made to order.<br>Find your new favourite bite.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All Burgers</button><button class="filter" data-filter="veg">Veg Burgers</button><button class="filter" data-filter="chicken">Chicken Burgers</button><button class="filter" data-filter="cheese">Cheese Burgers</button><button class="filter" data-filter="special">Special Burgers</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="offer-banner" id="offers">
+      <div class="offer-text"><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>GOOD FOOD.<br><em>GREAT DEALS.</em></h2><p>Make your next burger moment even better.</p><a href="#menu" class="btn btn-primary">GRAB THE DEAL <span>↗</span></a></div>
+      <div class="offer-art"><span class="offer-circle">20%<small>OFF</small></span><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=900&q=85" alt="Burger and fries" /></div>
+      <div class="offer-code">USE CODE <strong>HUNGRY20</strong></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85" alt="Freshly made burger" /><span>FRESH<br>EVERY<br>DAY</span></div>
+      <div class="about-copy"><p class="eyebrow">MORE THAN JUST A BURGER</p><h2>MADE FRESH.<br><em>SERVED WITH LOVE.</em></h2><p>At Burger House, every bite starts with fresh ingredients, bold flavours and a passion for doing burgers right. From the first sizzle to the final bite, we make every moment delicious.</p><div class="stats"><div><strong>8+</strong><small>Signature burgers</small></div><div><strong>2K+</strong><small>Happy customers</small></div><div><strong>100%</strong><small>Made fresh</small></div></div></div>
+    </section>
+
+    <section class="reviews section"><div class="section-heading"><div><p class="eyebrow">DON'T JUST TAKE OUR WORD</p><h2>LOVE AT FIRST<br><em>BITE.</em></h2></div><div class="review-score"><strong>★★★★★</strong><b>4.9/5</b><small>Customer happiness score</small></div></div>
+      <div class="review-grid"><article class="review-card"><div>★★★★★</div><p>“The burger was juicy, fresh and packed with flavour. Definitely coming back!”</p><b>— A Happy Customer</b></article><article class="review-card"><div>★★★★★</div><p>“Loved the crispy texture and the sauces. One of my favourite burger spots.”</p><b>— Burger Lover</b></article><article class="review-card"><div>★★★★★</div><p>“Great taste, generous portions and a really nice experience. Highly recommended.”</p><b>— Food Explorer</b></article></div>
+    </section>
+
+    <section class="newsletter" id="contact"><div><p class="eyebrow">THE GOOD STUFF, STRAIGHT TO YOU</p><h2>GET THE <em>JUICY</em> UPDATES.</h2><p>Sign up for fresh offers, new launches and burger love.</p></div><form id="newsletterForm"><input type="email" placeholder="Enter your email address" required aria-label="Email address"><button class="btn btn-primary" type="submit">SUBSCRIBE ↗</button></form></section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">B</span><span>BURGER<span class="brand-accent">HOUSE</span><small>GOOD FOOD. GOOD MOOD.</small></span></a><p>Freshly grilled happiness, one burger at a time.</p><div class="footer-links"><a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#offers">Offers</a><a href="#contact">Contact</a></div><small>© 2026 BURGER HOUSE. MADE FOR BURGER LOVERS.</small></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2>MY CART <span id="cartTitleCount">(0)</span></h2></div><button class="close-cart" id="cartClose" aria-label="Close cart">✕</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart"><span>🍔</span><h3>Your cart is hungry!</h3><p>Add a burger to get things rolling.</p><button class="btn btn-primary" id="browseMenu">EXPLORE MENU</button></div></div>
+    <div class="cart-summary" id="cartSummary" hidden><div><span>Subtotal</span><b id="subtotal">₹0</b></div><div><span>Delivery</span><b id="delivery">₹0</b></div><div><span>Discount</span><b class="discount" id="discount">−₹0</b></div><div class="grand-total"><span>Total</span><b id="grandTotal">₹0</b></div><p class="cart-hint">20% off up to ₹100 on orders above ₹499.</p><button class="btn btn-primary checkout-btn" id="checkoutBtn">PROCEED TO CHECKOUT ↗</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
